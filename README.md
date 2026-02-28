@@ -1,12 +1,36 @@
-# React + Vite
+# React + Tailwind CSS Ecommerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This project is an Ecommerce Website built using React and Tailwind CSS, providing a **modern** and **responsive** user interface. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- State Management: Uses React **Context API** and component **states** to manage global and local application state efficiently.
+- Product Storage: Includes a JavaScript file in assets that acts as a **mini database** to store and render products dynamically.
+- The system contains **user registration (SignUp)** and **user login**, also.  
+- Responsive Design: Built with Tailwind CSS to ensure mobile-first, responsive layouts.
+- Component-Based Architecture: Fully utilizes React **components** for modular and maintainable code.
+- Routing: Implemented React Router for navigation between different pages (like Home, Product, Cart).
+- Dynamic Rendering: Products are rendered dynamically based on category selection with **category** based **filtering**.
+- Event Handling: Uses onClick, onChange, and other event handlers for interactive UI.
+- Reusable Components: Created components like Navbar, ProductCard, Footer, Cart, etc., for maintainability and reusability. 
+
+---
+
+## React Concepts Used
+
+The project applies following **React** concepts for clean, reusable and maintainable code:
+
+- **useEffect Hook**
+- **Context API**
+- **useState Hook**  
+- **React Router**
+- **useNavigate Hook**
+- **component**
+- **state**
+
+---
+
